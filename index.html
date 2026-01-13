@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SonicStream - Premium Music Experience</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-white fs-3" href="#">Sonic<span
+                    style="color: var(--secondary);">Stream</span></a>
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Trending</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Artists</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Podcasts</a></li>
+                </ul>
+                <button class="btn btn-outline-light rounded-pill ms-lg-4 px-4">Log In</button>
+                <button class="btn btn-primary-glow rounded-pill ms-2 px-4">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <img src="hero-bg.png" alt="Abstract Music Background" class="hero-bg">
+        <div class="container hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <span class="badge rounded-pill bg-dark border border-secondary text-secondary mb-3 px-3 py-2">New
+                        Release</span>
+                    <h1 class="hero-title mb-4">Discover Sound<br>Without Limits.</h1>
+                    <p class="lead text-muted mb-5" style="max-width: 500px;">Stream over 90 million songs ad-free, in
+                        high-fidelity audio. The future of music is here.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-primary-glow rounded-pill px-5 py-3 fw-bold">Listen Now <i
+                                class="bi bi-play-fill"></i></button>
+                        <button class="btn btn-outline-light rounded-pill px-5 py-3 fw-bold">Explore</button>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-none d-lg-block">
+                    <!-- 3D style composition with glassmorphism cards (simulated with CSS) -->
+                    <div class="glass p-4 floating-element"
+                        style="max-width: 350px; margin: 0 auto; transform: rotate(-5deg);">
+                        <img src="album-cover.png" class="img-fluid rounded-3 mb-3 shadow-lg" alt="Now Playing">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h5 class="mb-1 text-white">Neon Dreams</h5>
+                                <p class="mb-0 text-muted small">Synthwave Sessions</p>
+                            </div>
+                            <i class="bi bi-heart-fill text-primary fs-4"></i>
+                        </div>
+                        <div class="progress mt-3" style="height: 4px; background: rgba(255,255,255,0.1);">
+                            <div class="progress-bar" role="progressbar"
+                                style="width: 65%; background-color: var(--secondary);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-end mb-5">
+                <div>
+                    <h6 class="text-uppercase text-primary letter-spacing-2 fw-bold">Trending Now</h6>
+                    <h2 class="fw-bold display-5">Top Charts</h2>
+                </div>
+                <a href="#" class="text-secondary text-decoration-none">View All <i class="bi bi-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card music-card glass h-100 border-0 p-3">
+                        <div class="position-relative">
+                            <img src="album-cover.png" class="card-img-top shadow-sm" alt="Album Art">
+                            <div class="position-absolute bottom-0 end-0 m-2">
+                                <button class="btn btn-primary rounded-circle shadow-lg"
+                                    style="width: 40px; height: 40px; padding: 0;"><i
+                                        class="bi bi-play-fill"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body px-0 pb-0">
+                            <h5 class="card-title text-white mt-2">Midnight Vibe</h5>
+                            <p class="card-text text-muted small">Lo-Fi Collective</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card music-card glass h-100 border-0 p-3">
+                        <div class="position-relative">
+                            <img src="album-cover.png" class="card-img-top shadow-sm" style="filter: hue-rotate(45deg);"
+                                alt="Album Art">
+                            <div class="position-absolute bottom-0 end-0 m-2">
+                                <button class="btn btn-primary rounded-circle shadow-lg"
+                                    style="width: 40px; height: 40px; padding: 0;"><i
+                                        class="bi bi-play-fill"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body px-0 pb-0">
+                            <h5 class="card-title text-white mt-2">Electric Soul</h5>
+                            <p class="card-text text-muted small">Future Bass</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card music-card glass h-100 border-0 p-3">
+                        <div class="position-relative">
+                            <img src="album-cover.png" class="card-img-top shadow-sm" style="filter: hue-rotate(90deg);"
+                                alt="Album Art">
+                            <div class="position-absolute bottom-0 end-0 m-2">
+                                <button class="btn btn-primary rounded-circle shadow-lg"
+                                    style="width: 40px; height: 40px; padding: 0;"><i
+                                        class="bi bi-play-fill"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body px-0 pb-0">
+                            <h5 class="card-title text-white mt-2">Purple Haze</h5>
+                            <p class="card-text text-muted small">Rock Legends</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card music-card glass h-100 border-0 p-3">
+                        <div class="position-relative">
+                            <img src="album-cover.png" class="card-img-top shadow-sm"
+                                style="filter: hue-rotate(180deg);" alt="Album Art">
+                            <div class="position-absolute bottom-0 end-0 m-2">
+                                <button class="btn btn-primary rounded-circle shadow-lg"
+                                    style="width: 40px; height: 40px; padding: 0;"><i
+                                        class="bi bi-play-fill"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body px-0 pb-0">
+                            <h5 class="card-title text-white mt-2">Deep Focus</h5>
+                            <p class="card-text text-muted small">Ambient Work</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-5 border-top border-secondary" style="--bs-border-opacity: .2;">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-4">Ready to start listening?</h2>
+            <button class="btn btn-primary-glow rounded-pill px-5 py-3 mb-5">Get Started Free</button>
+            <div class="row text-start mt-5">
+                <div class="col-md-3 mb-4">
+                    <h5 class="text-white mb-3">SonicStream</h5>
+                    <p class="text-muted small">The ultimate music experience for audiophiles and casual listeners
+                        alike.</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="text-white mb-3">Company</h6>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">About</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Jobs</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">For the Record</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="text-white mb-3">Communities</h6>
+                    <ul class="list-unstyled text-muted small">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">For Artists</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Developers</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Advertising</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h6 class="text-white mb-3">Social</h6>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-5"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white fs-5"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="text-muted small mt-5">&copy; 2024 SonicStream. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
